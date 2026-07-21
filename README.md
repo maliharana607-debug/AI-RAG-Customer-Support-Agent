@@ -2,15 +2,15 @@
 
 An AI-powered support assistant that answers user questions using Retrieval-Augmented Generation (RAG) with a custom knowledge base.
 
-## Features
+## ✨ Features
 
-- AI-powered question answering
 - Retrieval-Augmented Generation (RAG)
 - Semantic search
-- Streamlit user interface
+- AI-powered question answering
 - Claude API integration
+- Interactive Streamlit interface
 
-## Tech Stack
+## 🛠️ Tech Stack
 
 - Python
 - Streamlit
@@ -18,3 +18,15 @@ An AI-powered support assistant that answers user questions using Retrieval-Augm
 - ChromaDB
 - HuggingFace Embeddings
 - Anthropic Claude API
+
+## 📂 Project Structure
+
+AI-Knowledge-Base-Support-Agent/
+├── src/
+│   ├── rag_agent.py
+│   └── streamlit_rag_ui.py
+│
+├── assets/
+├── README.md
+├── requirements.txt
+└── .gitignore

@@ -1,0 +1,9 @@
+anthropic
+chromadb
+langchain
+langchain-community
+langchain-chroma
+pypdf
+python-dotenv
+sentence-transformers
+streamlit
