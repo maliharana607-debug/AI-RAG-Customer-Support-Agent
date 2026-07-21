@@ -21,7 +21,9 @@ An AI-powered support assistant that answers user questions using Retrieval-Augm
 
 ## 📂 Project Structure
 
+```text
 AI-Knowledge-Base-Support-Agent/
+│
 ├── src/
 │   ├── rag_agent.py
 │   └── streamlit_rag_ui.py
@@ -30,3 +32,4 @@ AI-Knowledge-Base-Support-Agent/
 ├── README.md
 ├── requirements.txt
 └── .gitignore
+```
