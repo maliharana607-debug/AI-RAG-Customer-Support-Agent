@@ -1,82 +1,141 @@
-# 🤖 AI Knowledge Base Support Agent
+# 📚 AI Knowledge Base Support Agent
 
-An AI-powered support assistant that answers user questions using Retrieval-Augmented Generation (RAG) with a custom knowledge base.
+An AI-powered customer support assistant built using **Retrieval-Augmented Generation (RAG)**. The application retrieves relevant information from a knowledge base and uses **Claude AI** to generate accurate, context-aware responses to user queries.
 
-## ✨ Features
+---
 
-- Retrieval-Augmented Generation (RAG)
-- Semantic search
-- AI-powered question answering
-- Claude API integration
-- Interactive Streamlit interface
+## 🚀 Features
+
+- 📚 Retrieval-Augmented Generation (RAG)
+- 🤖 AI-powered question answering using Claude AI
+- 🔎 Semantic search over a knowledge base
+- 💬 Natural language interaction
+- ⚡ Fast and responsive Streamlit interface
+- 🔒 Secure API key management using `.env`
+
+---
 
 ## 🛠️ Tech Stack
 
 - Python
 - Streamlit
+- Anthropic Claude API
 - LangChain
 - ChromaDB
-- HuggingFace Embeddings
-- Anthropic Claude API
+- LangChain Community
+- LangChain Chroma
+- Sentence Transformers
+- PyPDF
+- python-dotenv
+
+---
 
 ## 📂 Project Structure
 
 ```text
-AI-Knowledge-Base-Support-Agent/
+AI-Knowledge-Based-Support-Agent/
+│
+├── assets/
+│   ├── home.jpg
+│   └── ai-response.jpg
 │
 ├── src/
 │   ├── rag_agent.py
 │   └── streamlit_rag_ui.py
 │
-├── assets/
-├── README.md
+├── .gitignore
+├── LICENSE
 ├── requirements.txt
-└── .gitignore
+├── README.md
+└── .env (not included)
 ```
-## 🚀 Installation
+
+---
+
+## 📸 Screenshots
+
+### 🏠 Home Page
+
+![Home](assets/home.JPG)
+
+---
+
+### 🤖 AI Response
+
+![AI Response](assets/ai-response.JPG)
+
+---
+
+## ⚙️ Installation
+
+Clone the repository:
 
 ```bash
-git clone https://github.com/maliharana607-debug/AI-Knowledge-Base-Support-Agent.git
+git clone https://github.com/maliharana607-debug/AI-Knowledge-based-Support-Agent.git
+```
 
-cd AI-Knowledge-Base-Support-Agent
+Move into the project directory:
 
+```bash
+cd AI-Knowledge-based-Support-Agent
+```
+
+Install the required dependencies:
+
+```bash
 pip install -r requirements.txt
+```
 
+Create a `.env` file in the project root and add your Anthropic API key:
+
+```env
+ANTHROPIC_API_KEY=YOUR_ANTHROPIC_API_KEY
+```
+
+---
+
+## ▶️ Run the Application
+
+```bash
 streamlit run src/streamlit_rag_ui.py
 ```
 
-## 📌 Usage
+The application will open in your browser at:
 
-1. Add your Anthropic API key to the `.env` file.
-2. Run the Streamlit application.
-3. Ask questions related to the knowledge base.
-4. The AI retrieves relevant information and generates an accurate response.
-
-## 🔄 Workflow
-
-```text
-User Question
-      │
-      ▼
-Knowledge Base Search
-      │
-      ▼
-Relevant Context Retrieved
-      │
-      ▼
-Claude API
-      │
-      ▼
-AI Response
+```
+http://localhost:8501
 ```
 
-## 🚀 Future Improvements
+---
 
-- Support multiple documents
-- Add conversation memory
-- Display source citations
-- Deploy to the cloud
+## 🧠 How It Works
+
+1. Documents are processed and converted into vector embeddings.
+2. User questions are converted into embeddings.
+3. ChromaDB retrieves the most relevant information.
+4. Claude AI generates a context-aware response using the retrieved knowledge.
+
+---
+
+## 🔮 Future Improvements
+
+- Support multiple document formats
+- Upload custom knowledge bases
+- Conversation memory
+- Source citation for every answer
+- Multi-user support
+- Deploy as a cloud application
+
+---
 
 ## 📄 License
 
 This project is licensed under the MIT License.
+
+---
+
+## 👩‍💻 Author
+
+**Maliha Rana**
+
+If you found this project useful, consider giving it a ⭐ on GitHub.

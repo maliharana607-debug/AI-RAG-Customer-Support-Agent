@@ -38,8 +38,11 @@ Q: Is there a loyalty program?
 A: Yes, sign up for our rewards program and earn 1 point per dollar spent. Points can be redeemed for discounts.
 """
 
-st.title("📚 RAG Customer Support Agent")
-st.write("Ask questions about our company policies")
+st.title("📚 AI Knowledge Base Support Agent")
+
+st.markdown(
+    "Ask questions from the AI-powered knowledge base using Retrieval-Augmented Generation (RAG)."
+)
 
 if "messages" not in st.session_state:
     st.session_state.messages = []
