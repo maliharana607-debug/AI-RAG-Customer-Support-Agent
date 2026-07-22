@@ -2,8 +2,6 @@
 
 An AI-powered customer support assistant built using **Retrieval-Augmented Generation (RAG)**. The application retrieves relevant information from a knowledge base and uses **Claude AI** to generate accurate, context-aware responses to user queries.
 
----
-
 ## 🚀 Features
 
 - 📚 Retrieval-Augmented Generation (RAG)
@@ -12,8 +10,6 @@ An AI-powered customer support assistant built using **Retrieval-Augmented Gener
 - 💬 Natural language interaction
 - ⚡ Fast and responsive Streamlit interface
 - 🔒 Secure API key management using `.env`
-
----
 
 ## 🛠️ Tech Stack
 
@@ -27,8 +23,6 @@ An AI-powered customer support assistant built using **Retrieval-Augmented Gener
 - Sentence Transformers
 - PyPDF
 - python-dotenv
-
----
 
 ## 📂 Project Structure
 
@@ -50,21 +44,15 @@ AI-Knowledge-Based-Support-Agent/
 └── .env (not included)
 ```
 
----
-
 ## 📸 Screenshots
 
 ### 🏠 Home Page
 
 ![Home](assets/home.JPG)
 
----
-
 ### 🤖 AI Response
 
-![AI Response](assets/ai-response.JPG)
-
----
+![AI Response](assets/ai_response.JPG)
 
 ## ⚙️ Installation
 
@@ -92,8 +80,6 @@ Create a `.env` file in the project root and add your Anthropic API key:
 ANTHROPIC_API_KEY=YOUR_ANTHROPIC_API_KEY
 ```
 
----
-
 ## ▶️ Run the Application
 
 ```bash
@@ -106,16 +92,12 @@ The application will open in your browser at:
 http://localhost:8501
 ```
 
----
-
 ## 🧠 How It Works
 
 1. Documents are processed and converted into vector embeddings.
 2. User questions are converted into embeddings.
 3. ChromaDB retrieves the most relevant information.
 4. Claude AI generates a context-aware response using the retrieved knowledge.
-
----
 
 ## 🔮 Future Improvements
 
@@ -126,13 +108,9 @@ http://localhost:8501
 - Multi-user support
 - Deploy as a cloud application
 
----
-
 ## 📄 License
 
 This project is licensed under the MIT License.
-
----
 
 ## 👩‍💻 Author
 
